@@ -105,7 +105,7 @@ Redis Pub/Sub 유실은 Prometheus/Grafana를 통한 모니터링으로 확인.
 
 사용자는 공연 티켓팅 알림을 5분전, 10분전, 30분전, 1시간 전 으로 예약을 할 수 있으며, 해당 시간에 알림을 받을 수 있음.
 
-**비교군 : @Scheduled VS Spring Quartz Job Schdduler**
+**비교군 : @Scheduled VS Spring Quartz Job Scheduler**
 
 * @Scheduled
   * 알림 시간을 데이터베이스에 저장하고 @Scheduled로 주기적으로 확인을 하여 알림 요청을 보내도록 할 수 있음. 
