@@ -64,7 +64,7 @@ Message Queue Stack의 특징을 살펴본 후, Redis Pub/Sub을 고려해보았
 1. 메시지 유실 시 Redis Pub/Sub만으로는 대응할 수 없다. 
 
 
-## 결론
+### 결론
 따라서, 저희는 초기 유저 수를 100명으로 잡았기에, Redis Pub/Sub을 적용하여 메시지 유실 발생 여부를 확인해보기로 했습니다. 또한, Redis Pub/Sub 적용의 단점을 보안하기 위해, [Prometheus와 Grafana로 모니터링](https://velog.io/@junsu1222/Prometheus-Grafana-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95-%EC%9D%B4%EC%95%BC%EA%B8%B0)하여 메시지 유실 여부를 확인할 수 있었습니다. 
 
 
